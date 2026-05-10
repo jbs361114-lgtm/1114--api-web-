@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전주시 분리수거함 지도 - 1114 이상건</title>
+
+    <!-- Leaflet 지도 CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- 커스텀 스타일 -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- 상단 헤더: 학번 + 이름 포함 -->
+    <header>
+        <div class="header-inner">
+            <span class="header-title">전주시 분리수거함 위치 정보 서비스</span>
+            <span class="student-info">학번: 1114 &nbsp;|&nbsp; 이름: 이상건</span>
+        </div>
+    </header>
+
+    <!-- 사이드 패널 -->
+    <div id="side-panel">
+        <div class="panel-top">
+            <p class="panel-label">🗂 분리수거함 목록</p>
+            <div class="search-wrap">
+                <input type="text" id="search-input" placeholder="주소 또는 종류 검색…" />
+            </div>
+            <div class="stats-row">
+                <div class="stat-chip">
+                    <span class="stat-num" id="stat-total">-</span>
+                    <span class="stat-label">전체</span>
+                </div>
+                <div class="stat-chip">
+                    <span class="stat-num" id="stat-shown">-</span>
+                    <span class="stat-label">표시 중</span>
+                </div>
+            </div>
+        </div>
+        <ul id="bin-list">
+            <li class="empty-msg">데이터 로딩 중…</li>
+        </ul>
+    </div>
+
+    <!-- 지도 영역 -->
+    <div id="map"></div>
+
+    <!-- 로딩 오버레이 -->
+    <div id="loading-overlay">
+        <div class="spinner"></div>
+        <p>분리수거함 데이터를 불러오는 중…</p>
+    </div>
+
+    <!-- 에러 배너 -->
+    <div id="error-banner"></div>
+
+    <!-- 우측 하단 제작자 정보 -->
+    <div class="maker-info">
+        제작자: <strong>1114 이상건</strong>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- 앱 로직 -->
+    <script src="app.js"></script>
+</body>
+</html>
